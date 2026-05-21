@@ -1,7 +1,7 @@
-Set es una coleccion no ordenada, mutable y que no admite elementos 
-duplicados. Es útil para almacenar elementos únicos y realizar operaciones de conjunto como unión, intersección y diferencia.
+## Set es una coleccion no ordenada, mutable y que no admite elementos 
+## duplicados. Es útil para almacenar elementos únicos y realizar operaciones de conjunto como unión, intersección y diferencia.
 
-Se definen utilizando llaves {} o la función set().
+## Se definen utilizando llaves {} o la función set().
 
 s = {1, 2, 3, 4}
 s.add(5)  # Agrega el elemento 5 al conjunto
@@ -10,7 +10,7 @@ s.discard(3)  # Elimina el elemento 3 del conjunto, no genera error si no existe
 s.pop()  # Elimina y devuelve un elemento aleatorio del conjunto
 s.clear()  # Elimina todos los elementos del conjunto
 
-como son un conjunto se puede hacer union, interseccion, diferencia, etc, ejemplo
+## como son un conjunto se puede hacer union, interseccion, diferencia, etc, ejemplo
 
 A = {1, 2, 3}
 B = {3, 4, 5}
