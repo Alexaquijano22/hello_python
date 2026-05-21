@@ -1,0 +1,1 @@
+## Como si fuera el constructor de un paquete, se pueden importar las funciones, clases, etc, que se quieran que esten disponibles al importar el paquete, en este caso se importan las funciones contar_palabras y a_mayusculas del modulo utilidades, para que al importar el paquete analizador, se puedan usar esas funciones directamente sin tener que importar el modulo utilidades.
